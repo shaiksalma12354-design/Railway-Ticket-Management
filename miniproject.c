@@ -57,7 +57,7 @@ int main()
         printf("1.To Addrecord\n");
         printf("2.To Search any record\n");
         printf("3.To Delete any record\n");
-        printf("4.To all Displayrecords\n");
+        printf("4.To  Display all records\n");
         printf("5.To Update a record\n");
         printf("6. Exit\n");
         printf("Enter choice:");
@@ -214,7 +214,7 @@ void updaterecord()
         if (sscanf(line, "%s %s %d %d %s %f",
                    s[count2].pname, s[count2].pid,
                    &s[count2].tno, &s[count2].sclass,
-                   s[count2].destination, &s[count2].tcost) == 5) 
+                   s[count2].destination, &s[count2].tcost) == 6) 
        {
             count2++;
         }
